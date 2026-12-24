@@ -1,4 +1,4 @@
-## Hi, I'm Polycarp Magati 👋
+## Hi, I'm Polycarp Magati 
 
 **Software Engineer | Backend Systems | API Integration | AI Automation**
 
